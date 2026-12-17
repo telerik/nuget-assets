@@ -9,6 +9,9 @@ Assets are organized by product. Each product has its own folder containing the 
 | Folder | Product |
 |--------|---------|
 | `maui/` | Telerik UI for .NET MAUI |
+| `avalonia/` | Telerik UI for Avalonia |
+| `document-processing/` | Telerik Document Processing |
+| `reporting/` | Telerik Reporting |
 
 ## Usage
 
